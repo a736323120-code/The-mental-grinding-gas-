@@ -1,0 +1,7 @@
+{
+  "name": "Smart Puzzle Challenge",
+  "description": "لعبة ألغاز ذهنية متنوعة تتضمن مستويات صعوبة متدرجة مع نظام تلميحات ذكي",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
